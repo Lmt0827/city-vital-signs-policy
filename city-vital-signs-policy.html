@@ -79,6 +79,27 @@ header .meta {
   z-index: 1;
 }
 
+header .pdf-download {
+  display: inline-block;
+  margin-top: 1.2rem;
+  padding: 0.6rem 1.5rem;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  position: relative;
+  z-index: 1;
+}
+
+header .pdf-download:hover {
+  background: rgba(255,255,255,0.25);
+  border-color: rgba(255,255,255,0.5);
+}
+
 /* Tabs */
 .tab-nav {
   display: flex;
@@ -418,6 +439,7 @@ footer .sources .src-url {
     <h1>城市体征监测政策分析报告</h1>
     <p class="subtitle">2026年7月国内外政策文件及参数指标规范深度分析</p>
     <p class="meta">报告日期：2026年7月27日 | 数据来源：国家标准化管理委员会、住建部、ISO、EU等权威机构</p>
+    <a href="city-vital-signs-policy.pdf" class="pdf-download" download>下载PDF报告</a>
   </div>
 </header>
 
